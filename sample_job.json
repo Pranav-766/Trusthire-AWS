@@ -1,0 +1,6 @@
+{
+  "title": "Senior Backend Engineer",
+  "required_skills": ["Python", "FastAPI", "PostgreSQL", "Docker", "REST APIs", "SQL"],
+  "min_years_experience": 5,
+  "nice_to_have": ["Kubernetes", "Redis", "AWS", "CI/CD"]
+}

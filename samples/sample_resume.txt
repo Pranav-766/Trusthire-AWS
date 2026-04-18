@@ -1,0 +1,31 @@
+Name: Jane Smith
+Email: jane.smith@email.com
+Phone: +1-555-867-5309
+
+SUMMARY
+Experienced backend engineer with 6 years building scalable Python services and data pipelines.
+
+SKILLS
+Python, FastAPI, Django, PostgreSQL, Redis, Docker, Kubernetes, AWS, REST APIs, SQL, Git, CI/CD
+
+EXPERIENCE
+
+Senior Software Engineer — TechCorp (2021–Present, 3 years)
+- Led migration of monolith to microservices using FastAPI and Docker
+- Reduced API latency by 40% through Redis caching strategies
+- Mentored a team of 3 junior engineers
+
+Software Engineer — StartupXYZ (2019–2021, 2 years)
+- Built REST APIs serving 500k daily active users
+- Designed PostgreSQL schemas and wrote complex SQL queries
+- Integrated third-party payment and notification services
+
+Junior Developer — WebAgency (2018–2019, 1 year)
+- Developed Django web applications for SME clients
+- Maintained CI/CD pipelines using GitHub Actions
+
+EDUCATION
+BSc Computer Science — State University, 2018
+
+CERTIFICATIONS
+AWS Certified Developer – Associate
